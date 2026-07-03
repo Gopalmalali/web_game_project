@@ -1,0 +1,18 @@
+{
+   "white":{
+      "rook": "./assets/peices/rook.svg",
+      "knight": "./assets/peices/knight.svg",
+      "bishop": "./assets/peices/bishop.svg",
+      "queen": "./assets/peices/queen.svg",
+      "king": "./assets/peices/king.svg",
+      "pawn": "./assets/peices/pawn.svg"
+   },
+   "black":{
+      "rook": "./assets/peices/rook-b.svg",
+      "knight": "./assets/peices/knight-b.svg",
+      "bishop": "./assets/peices/bishop-b.svg",
+      "queen": "./assets/peices/queen-b.svg",
+      "king": "./assets/peices/king-b.svg",
+      "pawn": "./assets/peices/pawn-b.svg"
+   }
+}
